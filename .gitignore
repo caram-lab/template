@@ -1,0 +1,37 @@
+# --- Caram Lab policy: code only. Data goes to Zenodo or lab storage. ---
+data/
+raw/
+*.ptu
+*.pt3
+*.phu
+*.spe
+*.sif
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.npy
+*.npz
+*.mat
+*.opj
+*.opju
+# Small example files can be added on purpose with: git add -f <file>
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
