@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "REPLACE: short descriptive title of this code"
+abstract: "REPLACE: one or two sentences on what the code does and which paper it supports."
+type: software
+license: MIT
+repository-code: "https://github.com/caram-lab/REPLACE-repo-name"
+authors:
+  # List the people who wrote the code, in order. Copy the block for each person.
+  - family-names: "REPLACE"
+    given-names: "REPLACE"
+    affiliation: "University of California, Los Angeles"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Caram"
+    given-names: "Justin R."
+    affiliation: "University of California, Los Angeles"
+    orcid: "https://orcid.org/0000-0001-5126-3829"
+keywords:
+  - spectroscopy
+# When the code supports a paper, uncomment and fill in so citations point to the paper too.
+# preferred-citation:
+#   type: article
+#   title: "REPLACE"
+#   doi: "10.xxxx/xxxxx"
+#   journal: "REPLACE"
+#   year: 2027
+#   authors:
+#     - family-names: "REPLACE"
+#       given-names: "REPLACE"
